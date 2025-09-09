@@ -1,1 +1,1 @@
-"Ez a gthub projekt tartalmazza a vizsgaremekle¡r s t"
+"Ez a gthub projekt tartalmazza a vizsgaremek leirasat"
